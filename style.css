@@ -1175,12 +1175,18 @@ dialog::backdrop {
     transition: none !important;
   }
 }
-.portraits img,
-.photos img {
-  filter: contrast(.90) brightness(1.06) saturate(.88);
+.portraits img {
+  filter: contrast(.95) brightness(1.03) saturate(.94);
 }
 
-.portraits .snap::before,
+.portraits .snap::before {
+  opacity: .40;
+}
+
+.photos img {
+  filter: contrast(.87) brightness(1.10) saturate(.90);
+}
+
 .photos .snap::before {
-  opacity: .25;
+  opacity: .15;
 }
