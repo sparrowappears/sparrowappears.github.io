@@ -65,24 +65,15 @@
         <h2 id="record-title">out of the forest</h2>
       </div>
       <div class="music-box">
-        <ol class="tracks" aria-label="30-second song previews. Times show full track lengths.">
-          <li><a class="track" href="audio/here-again.mp3" aria-label="Play a 30-second preview of here again"><span class="round"><svg aria-hidden="true"><use href="#play"/></svg></span><span class="song">here again</span><time datetime="PT2M">2:00</time></a></li>
-          <li><a class="track" href="audio/like-the-weather.mp3" aria-label="Play a 30-second preview of like the weather"><span class="round"><svg aria-hidden="true"><use href="#play"/></svg></span><span class="song">like the weather</span><time datetime="PT3M4S">3:04</time></a></li>
-          <li><a class="track" href="audio/wilderness.mp3" aria-label="Play a 30-second preview of wilderness"><span class="round"><svg aria-hidden="true"><use href="#play"/></svg></span><span class="song">wilderness</span><time datetime="PT3M18S">3:18</time></a></li>
-          <li><a class="track" href="audio/creature.mp3" aria-label="Play a 30-second preview of creature"><span class="round"><svg aria-hidden="true"><use href="#play"/></svg></span><span class="song">creature</span><time datetime="PT4M33S">4:33</time></a></li>
-        </ol>
-        <audio id="player" preload="none"></audio>
-        <div class="transport" hidden>
-          <span>Preview</span><span id="elapsed">0:00</span>
-          <input type="range" min="0" max="30" value="0" step="0.1" aria-label="Preview position">
-          <span>0:30</span>
-        </div>
-        <span class="sr-only" role="status" id="playing"></span>
-        <p class="error" role="alert" hidden>This preview couldn’t load. Use “Listen to EP” to hear the record.</p>
+        <iframe src="https://sparrow.ffm.to/outoftheforest"
+          title="Listen to out of the forest on Feature.fm"
+          width="350" height="900" loading="lazy" allow="autoplay"
+          style="display:block;width:100%;max-width:100%;border:0;"></iframe>
       </div>
       <div class="actions" id="press">
         <a class="listen" href="https://sparrow.ffm.to/outoftheforest" target="_blank" rel="noopener">Listen to EP <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
         <a class="under" href="downloads/Sparrow-Press-Kit.zip" download><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Download press kit</a>
+        <a class="under" href="https://www.instagram.com/sparrowappears/" target="_blank" rel="noopener">Request MP3s / WAVs <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
       </div>
     </section>
 
@@ -144,6 +135,7 @@
         <a href="downloads/Sparrow-Press-Photos.zip" download>Three press photos <small>ZIP</small></a>
         <a href="assets/out-of-the-forest.jpg" download>Cover artwork <small>JPG</small></a>
       </div>
+      <a class="under" href="https://www.instagram.com/sparrowappears/" target="_blank" rel="noopener">Request MP3s / WAVs</a>
       <a class="under" href="#contact">Press &amp; booking</a>
     </div>
   </dialog>
